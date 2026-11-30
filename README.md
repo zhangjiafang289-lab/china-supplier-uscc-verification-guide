@@ -12,7 +12,7 @@ All six browser-based buyer tools are free with zero login on the **[JFScope Fre
 
 | Tool | What It Calculates | Direct Link |
 |---|---|---|
-| **Manufacturing Clusters & Address Check** | Compare High-spec, Mid (Best value) & Budget factory regions across 160 products, match 3,311 Chinese districts / USCC area codes & copy 1688 factory search terms | **[jfscope.com/clusters/](https://jfscope.com/clusters/)** ([ES](https://jfscope.com/es/clusters/) · [PT](https://jfscope.com/pt/clusters/)) |
+| **Manufacturing Clusters & Address Check** | Explore 160 export products, 296 sourced Chinese towns across 20 provinces, 5 address clues & 1688 Chinese factory search terms | **[jfscope.com/clusters/](https://jfscope.com/clusters/)** ([ES](https://jfscope.com/es/clusters/) · [PT](https://jfscope.com/pt/clusters/)) |
 | **Supplier Verify** | 18-digit GB 32100-2015 USCC check digit, `91`/`92`/`93` entity type, QR scan, PI bank check & GLEIF/RDAP | **[jfscope.com/verify/](https://jfscope.com/verify/)** |
 | **Supplier Status & 2027 Holidays** | Live Beijing factory/bank/port hours, Chinese New Year 2027 shutdowns (Feb 5–13) & reverse arrival lead-time math | **[jfscope.com/status/](https://jfscope.com/status/)** |
 | **Incoterms 2020 Chart** | 10-step cost allocation & risk transfer comparison (EXW, FCA, FOB, CIF, DAP, DDP) | **[jfscope.com/incoterms/](https://jfscope.com/incoterms/)** |
@@ -68,9 +68,15 @@ Every registered Chinese company or market stall holds an 18-character Unified S
 
 ### Regional Cluster Matching & Supplier Shortlist Guides (Updated Nov 2026)
 
-- **[China Manufacturing Clusters & Address Check (160 Products, 3 Tiers)](https://jfscope.com/clusters/)** ([Español](https://jfscope.com/es/clusters/) · [Português](https://jfscope.com/pt/clusters/)) — Compare High-spec, Mid (Best value), and Budget factory regions across 16 industries and match 3,311 districts / USCC prefixes
+- **[China Manufacturing Clusters & Address Check (160 Products, 296 Sourced Towns)](https://jfscope.com/clusters/)** ([Español](https://jfscope.com/es/clusters/) · [Português](https://jfscope.com/pt/clusters/)) — Browse 160 export products, 296 sourced Chinese towns across 20 provinces, 5 address clues, and 1688 Chinese factory search terms
 - **[How to Compare China Manufacturing Regions for Sourcing](https://jfscope.com/how-to-compare-china-manufacturing-regions-for-sourcing/)** — Matching product categories to industrial belts, ports, and lead times
 - **[Real Supplier Review Example](https://jfscope.com/supplier-review-example/)** — Side-by-side shortlist documentation covering factory-vs-trader signals and landed-cost risks
 - **[Packaging Supplier Research in China](https://jfscope.com/packaging-supplier-research-china/)** — Finding reliable custom box and packaging factories
 - **[Chinese-Brand Vehicle Sourcing](https://jfscope.com/chinese-brand-vehicle-sourcing/)** — Export compliance, inspection, and sourcing workflow for Chinese vehicles
 - **[On-Site Factory Verification](https://jfscope.com/factory-verification/)** — Physical facility, production line, and license checks before deposit
+
+### Latest Shipping & Multilingual Importer Guides (Updated Nov 29–30, 2026)
+
+- **[Shipping From China to South Africa (2026)](https://jfscope.com/shipping-from-china-to-south-africa/)** — Ocean FCL/LCL, air & express transit times, Durban/Cape Town/Johannesburg corridors, five landed-cost layers, low-freight LCL traps & DDP `SAD 500` customs paperwork
+- **Español (New Guides):** [Cuándo inspeccionar antes del envío](https://jfscope.com/es/inspection-timing-before-china-shipment/) · [Alibaba vs AliExpress vs Made-in-China](https://jfscope.com/es/alibaba-vs-aliexpress-vs-made-in-china/) · [FCA vs EXW vs DAP](https://jfscope.com/es/fca-vs-exw-vs-dap/) · [Costos y tiempos de envío en Alibaba](https://jfscope.com/es/alibaba-shipping-cost-and-time/)
+- **Português (New Guides):** [Alibaba vs AliExpress vs Made-in-China](https://jfscope.com/pt/alibaba-vs-aliexpress-vs-made-in-china/) · [FCA vs EXW vs DAP](https://jfscope.com/pt/fca-vs-exw-vs-dap/) · [Custos e prazos de envio no Alibaba](https://jfscope.com/pt/alibaba-shipping-cost-and-time/)
