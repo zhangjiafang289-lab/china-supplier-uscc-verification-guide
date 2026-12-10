@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zhangjiafang289-lab.github.io/china-supplier-uscc-verification-guide/sitemap.xml

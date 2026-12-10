@@ -80,3 +80,16 @@ Every registered Chinese company or market stall holds an 18-character Unified S
 - **[Shipping From China to South Africa (2026)](https://jfscope.com/shipping-from-china-to-south-africa/)** — Ocean FCL/LCL, air & express transit times, Durban/Cape Town/Johannesburg corridors, five landed-cost layers, low-freight LCL traps & DDP `SAD 500` customs paperwork
 - **Español (New Guides):** [Cuándo inspeccionar antes del envío](https://jfscope.com/es/inspection-timing-before-china-shipment/) · [Alibaba vs AliExpress vs Made-in-China](https://jfscope.com/es/alibaba-vs-aliexpress-vs-made-in-china/) · [FCA vs EXW vs DAP](https://jfscope.com/es/fca-vs-exw-vs-dap/) · [Costos y tiempos de envío en Alibaba](https://jfscope.com/es/alibaba-shipping-cost-and-time/)
 - **Português (New Guides):** [Alibaba vs AliExpress vs Made-in-China](https://jfscope.com/pt/alibaba-vs-aliexpress-vs-made-in-china/) · [FCA vs EXW vs DAP](https://jfscope.com/pt/fca-vs-exw-vs-dap/) · [Custos e prazos de envio no Alibaba](https://jfscope.com/pt/alibaba-shipping-cost-and-time/)
+### Latest 2027 Sourcing Tools & Field Notes (Updated Dec 2026)
+
+- **[Canton Fair 2027 Cost Calculator (`/canton-fair-cost-calculator/`)](https://jfscope.com/canton-fair-cost-calculator/)** — Interactive trip budget vs. remote China sourcing break-even calculator (flights, hotel, booth coverage & order threshold)
+- **[Canton Fair Sourcing Guide (`/canton-fair/`)](https://jfscope.com/canton-fair/)** — Phase dates, booth verification, and remote agent alternative in Guangzhou & Yiwu
+- **[Alibaba Factory or Trading Company? (`/alibaba-factory-or-trader/`)](https://jfscope.com/alibaba-factory-or-trader/)** — 60-second check using insured staff count, business scope, and free Chrome extension
+- **[Chinese New Year 2027 Factory Shutdown Dates (`/chinese-new-year-2027-factory-shutdown/`)](https://jfscope.com/chinese-new-year-2027-factory-shutdown/)** — Real Yiwu/Ningbo sea-freight cutoffs and post-holiday restart timelines
+
+### Additional Official JFScope Field Notes & Reference Profiles
+
+- **[JFScope China Sourcing Notes on Blogger](https://jfscope.blogspot.com/)** — Field articles on CNY 2027 cutoffs, Alibaba factory checks, South Africa shipping, and DDP customs
+- **[JFScope Sourcing Essays on Mataroa](https://jfscope.mataroa.blog/)** — Plain-text guides on Canton Fair 2027 budgets, 1688 consolidation, and China manufacturing clusters
+- **[JFScope Newsletter on Substack](https://jfscope.substack.com/)** — Buyer-side China sourcing memos and landed-cost breakdowns
+- **[JFScope Independent Profile on ProvenExpert](https://www.provenexpert.com/en-us/jfscope/)** · **[FindSourcingAgents Directory](https://findsourcingagents.com/agency/jfscope)** · **[JFScope Tumblr Archive](https://www.tumblr.com/jfscope)**
